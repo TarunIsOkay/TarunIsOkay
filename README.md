@@ -2,7 +2,7 @@
   <img src="tarun-github-banner.png" width="100%" alt="Tarun - Learning, Building, Improving">
 </div>
 
-### Hey there! 👋 I'm Tarun
+# Hey there! 👋 I'm Tarun
 
 ### 🌱 Aspiring Software Developer | Python Beginner
 
