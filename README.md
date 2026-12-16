@@ -1,4 +1,6 @@
-&#x20;\<div align="center">   \<img src="tarun-github-banner.png" width="100%" alt="Tarun - Learning, Building, Improving"> \</div>
+<div align="center">
+  <img src="tarun-github-banner.png" width="100%" alt="Tarun - Learning, Building, Improving">
+</div>
 
 # Hey there! 👋 I'm Tarun
 
